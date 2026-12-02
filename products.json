@@ -1,0 +1,66 @@
+[
+  {
+    "id": "01",
+    "name": "AURA French Door Refrigerator",
+    "category": "Refrigeration",
+    "price": 1299,
+    "spec": "28 cu. ft. \u00b7 Smart cooling",
+    "image": "assets/refrigerator.svg"
+  },
+  {
+    "id": "02",
+    "name": "NOVA Front Load Washer",
+    "category": "Laundry",
+    "price": 749,
+    "spec": "4.8 cu. ft. \u00b7 Steam cycle",
+    "image": "assets/washer.svg"
+  },
+  {
+    "id": "03",
+    "name": "NOVA Heat Pump Dryer",
+    "category": "Laundry",
+    "price": 819,
+    "spec": "7.4 cu. ft. \u00b7 Energy-minded",
+    "image": "assets/dryer.svg"
+  },
+  {
+    "id": "04",
+    "name": "FORGE Built-In Oven",
+    "category": "Cooking",
+    "price": 999,
+    "spec": "30 in. \u00b7 Convection cooking",
+    "image": "assets/oven.svg"
+  },
+  {
+    "id": "05",
+    "name": "LUMEN Countertop Microwave",
+    "category": "Cooking",
+    "price": 219,
+    "spec": "1.6 cu. ft. \u00b7 Sensor heating",
+    "image": "assets/microwave.svg"
+  },
+  {
+    "id": "06",
+    "name": "BREEZE Smart Air Conditioner",
+    "category": "Climate",
+    "price": 549,
+    "spec": "12,000 BTU \u00b7 Quiet mode",
+    "image": "assets/ac.svg"
+  },
+  {
+    "id": "07",
+    "name": "MODO Espresso Machine",
+    "category": "Small Appliances",
+    "price": 349,
+    "spec": "15-bar pump \u00b7 Milk frother",
+    "image": "assets/coffee.svg"
+  },
+  {
+    "id": "08",
+    "name": "CRISP Digital Air Fryer",
+    "category": "Small Appliances",
+    "price": 139,
+    "spec": "6-qt capacity \u00b7 Touch controls",
+    "image": "assets/airfryer.svg"
+  }
+]
